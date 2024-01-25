@@ -61,7 +61,7 @@ Check if the item still exists in OBS and on a scene.
 
 Get the alignment of the Item.
 
-@*return* [`alignment`](../types/Enums.md#alignmenttype) — The alignment of the Item if found, nil otherwise.
+@*return* [`alignment`](Enums.md#alignmenttype) — The alignment of the Item if found, nil otherwise.
 
 ## getItemID
 
@@ -211,7 +211,7 @@ Scene
 
 Set the alignment of the Item.
 
-@*param* [`alignment`](../types/Enums.md#alignmenttype) — The alignment.
+@*param* [`alignment`](Enums.md#alignmenttype) — The alignment.
 
 @*return* `success` — True if the alignment was set successfully, false otherwise.
 
@@ -492,7 +492,7 @@ Get the ID of the source.
 
 Get the type of the source.
 
-@*return* [`sourceType`](../types/Enums.md#sourcetype) — The type of the source
+@*return* [`sourceType`](Enums.md#sourcetype) — The type of the source
 
 
 ## getWidth

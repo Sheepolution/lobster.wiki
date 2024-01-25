@@ -36,7 +36,7 @@ function source.getSourceById(id: string)
   -> source: Source?
 ```
 
-Get a [Source](../objects/Source.md) by ID.
+Get a [Source](Source.md) by ID.
 
 @*param* `id` — The ID of the Source.
 
@@ -50,7 +50,7 @@ function source.getSourceByName(name: string)
   -> source: Source?
 ```
 
-Get a [Source](../objects/Source.md) by name.
+Get a [Source](Source.md) by name.
 
 @*param* `name` — The name of the Source.
 
@@ -64,11 +64,11 @@ function source.newFilter(name: string, filterType: FilterType, properties?: tab
   -> filter: Filter
 ```
 
-Create a new [Filter](../objects/Filter.md).
+Create a new [Filter](Filter.md).
 
 @*param* `name` — The name of the filter.
 
-@*param* [`filterType`](../types/Enums.md#filtertype) — The type of the filter.
+@*param* [`filterType`](Enums.md#filtertype) — The type of the filter.
 
 @*param* `properties` — Optional. The settings of the filter.
 
@@ -83,11 +83,11 @@ function source.newSource(name: string, sourceType: SourceType, properties?: tab
   -> source: Source
 ```
 
-Create a new [Source](../objects/Source.md).
+Create a new [Source](Source.md).
 
 @*param* `name` — The name of the Source.
 
-@*param* [`sourceType`](../types/Enums.md#sourcetype) — The type of the Source.
+@*param* [`sourceType`](Enums.md#sourcetype) — The type of the Source.
 
 @*param* `properties` — Optional. The properties of the Source.
 
@@ -104,7 +104,7 @@ function source.useSourceByID(id: any, callback: function)
   -> success: boolean
 ```
 
-Use a [Source](../objects/Source.md) found by ID in a callback to fetch the Source only once, optimizing performance.
+Use a [Source](Source.md) found by ID in a callback to fetch the Source only once, optimizing performance.
 
 @*param* `callback` — The callback to use the Source in.
 
@@ -118,7 +118,7 @@ function source.useSourceByName(name: any, callback: function)
   -> success: boolean
 ```
 
-Use a [Source](../objects/Source.md) found by name in a callback to fetch the Source only once, optimizing performance.
+Use a [Source](Source.md) found by name in a callback to fetch the Source only once, optimizing performance.
 
 @*param* `callback` — The callback to use the Source in.
 

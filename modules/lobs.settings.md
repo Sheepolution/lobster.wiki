@@ -9,7 +9,7 @@ function settings.setProperties(properties: table[])
 
 Configure the description and properties for this script.
 
-@*param* [`properties`](../types/Property.md) — The properties to configure.
+@*param* [`properties`](Property.md) — The properties to configure.
 
 **Example**
 ```lua

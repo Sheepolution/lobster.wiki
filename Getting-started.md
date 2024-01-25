@@ -69,8 +69,8 @@ end
 There are multiple ways to do it right:
 
 * Add the filter after adding it to a scene.
-* Use [`dog_image:useSource(callback)`](objects/Source#usesource).
-* Use [`scene:newSource()`](objects/Scene#newSource) instead.
+* Use [`dog_image:useSource(callback)`](Source#usesource).
+* Use [`scene:newSource()`](Scene#newSource) instead.
 
 If you want a reference to a source, and you know what you are doing, you can use `local source_obs, release = source:getOBSSource`. The `release` boolean will tell you whether you should release the source after you're done with it.
 
@@ -81,7 +81,7 @@ By calling [`lobs.debug()`](api#lobsdebug) you can enable debug logging. This wi
 
 ## Properties
 
-Properties can be set using [`lobs.settings.setProperties`](modules/settings#setproperties). All [property types](types/Property) except groups are currently supported.
+Properties can be set using [`lobs.settings.setProperties`](settings#setproperties). All [property types](Property) except groups are currently supported.
 
 Here is an example. Note that we don't call the function in a callback. This way we set the properties before OBS has requested the data.
 

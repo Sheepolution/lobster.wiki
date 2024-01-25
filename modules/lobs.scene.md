@@ -40,7 +40,7 @@ function scene.getItemByType(sourceType: SourceType, n?: integer)
 
 Get an Item in the current Scene by type.
 
-@*param* [`sourceType`](../types/Enums.md#sourcetype) — The type of the Item.
+@*param* [`sourceType`](Enums.md#sourcetype) — The type of the Item.
 
 @*param* `n` — Optional. The number of the Item to get. If not provided, the first Item found will be returned.
 
@@ -97,7 +97,7 @@ Create a new Source added as an Item to the current Scene.
 
 @*param* `name` — The name of the Source.
 
-@*param* [`sourceType`](../types/Enums.md#sourcetype) — The type of the Source.
+@*param* [`sourceType`](Enums.md#sourcetype) — The type of the Source.
 
 @*param* `properties` — Optional. The properties of the Source.
 

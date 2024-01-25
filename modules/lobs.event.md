@@ -8,7 +8,7 @@ function event.addSignal(signal: SignalType, callback?: function)
 
 Add a signal listener.
 
-@*param* `signal` — The [SignalType](../types/Enums.md#signaltype) to listen for.
+@*param* `signal` — The [SignalType](Enums.md#signaltype) to listen for.
 
 @*param* `callback` — The function to call when the signal is received.
 
@@ -22,7 +22,7 @@ fun(event: EventType)?
 
 A callback that is called when an event is received.
 
-@*param* `event` — The incoming [EventType](../types/Enums.md#eventtype).
+@*param* `event` — The incoming [EventType](Enums.md#eventtype).
 
 
 ## lobs.event.signal
@@ -34,4 +34,4 @@ fun(signal: SignalType, ...any)?
 
 A callback that is called when a signal is received.
 
-@*param* `signal` — The  incoming [SignalType](../types/Enums.md#eventtype).
+@*param* `signal` — The  incoming [SignalType](Enums.md#eventtype).

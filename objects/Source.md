@@ -167,7 +167,7 @@ Get the ID of the source.
 
 Get the type of the source.
 
-@*return* [`sourceType`](../types/Enums.md#sourcetype) — The type of the source
+@*return* [`sourceType`](Enums.md#sourcetype) — The type of the source
 
 
 ## getWidth

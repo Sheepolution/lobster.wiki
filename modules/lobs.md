@@ -33,7 +33,7 @@ A callback for when a scene has been found, which can take a few moments when OB
 
 Use this callback for loading sources to be safe.
 
-@[`scene`](../objects/Scene.md) - The scene that was found.
+@[`scene`](Scene.md) - The scene that was found.
 
 
 ## lobs.release
