@@ -60,7 +60,7 @@ Get an Item in the Scene by name.
 
 Get an Item in the Scene by type.
 
-@*param* [`sourceType`](../types/Enums.md#sourcetype) — The type of the Item.
+@*param* [`sourceType`](Enums.md#sourcetype) — The type of the Item.
 
 @*param* `n` — Optional. The number of the Item to get. If not provided, the first Item found will be returned.
 
@@ -92,7 +92,7 @@ Create a new Source added as an Item to the current Scene.
 
 @*param* `name` — The name of the Source.
 
-@*param* [`sourceType`](../types/Enums.md#sourcetype) — The type of the Source.
+@*param* [`sourceType`](Enums.md#sourcetype) — The type of the Source.
 
 @*param* `properties` — Optional. The properties of the Source.
 
@@ -272,7 +272,7 @@ Get the ID of the source.
 
 Get the type of the source.
 
-@*return* [`sourceType`](../types/Enums.md#sourcetype) — The type of the source
+@*return* [`sourceType`](Enums.md#sourcetype) — The type of the source
 
 
 ## getWidth
