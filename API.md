@@ -2,22 +2,23 @@
 
 ## Objects
 
-* [Source](objects/Source)
-* [Scene](objects/Scene)
-* [Filter](objects/Filter)
-* [Item](objects/Item)
+* [Source](Source)
+* [Scene](Scene)
+* [Filter](Filter)
+* [Item](Item)
 
 ## Modules
 
-* [lobs](modules/lobs)
-* [lobs.source](modules/source)
-* [lobs.scene](modules/scene)
-* [lobs.event](modules/event)
-* [lobs.hotkey](modules/hotkey)
-* [lobs.timer](modules/timer)
-* [lobs.settings](modules/settings)
-* [lobs.util](modules/util)
+* [lobs](lobs)
+* [lobs.source](source)
+* [lobs.scene](scene)
+* [lobs.event](event)
+* [lobs.hotkey](hotkey)
+* [lobs.timer](timer)
+* [lobs.settings](settings)
+* [lobs.util](util)
 
 ## Types
 
-* [Enums](types/Enums)
+* [Enums](Enums)
+* [Property](Property)
