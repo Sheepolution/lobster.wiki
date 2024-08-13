@@ -47,22 +47,19 @@ function lobs.ready(scene)
     -- The source, meaning the image in OBS, DOES NOT exist at this point.
     -- dog_image, meaning the object in Lua, DOES exist.
 
-    if not dog_image then
-        return
-    end
-
     local filter = lobs.source.newFilter("Brightness", "color_filter", {brightness = 0.5})
 
-    -- We add a filter to the source. Except the source doesn't exist
-    -- There is also no point for the function to make a new source.
-    -- Because at the end of the function the source would be released and thus destroyed.
+    -- We add a filter to the source. Except the source doesn't exist.
+    -- We only have information on what the source should be like, but there are no references to it.
+    -- There is also no point for the function to make a new source,
+    -- because at the end of the function the reference would be released and thus the source destroyed.
     dog_image:addFilter(filter)
 
-    -- In this function we do make ths source, as it will be added to the scene.
+    -- In this function we do make the source, as it will be added to the scene.
     -- The source has no filters, because that information was never added.
     local item = scene:addSource(dog_image)
 
-    -- The source has been added to the scene, so now it still exists.
+    -- The source has been added to the scene, so now it still exists, as it has a reference.
 end
 ```
 
