@@ -134,4 +134,4 @@ lobs.settings.setProperties(
 )
 ```
 
-![](https://github.com/Sheepolution/lobster/blob/master/images/lobster.gif)
+![](https://github.com/Sheepolution/lobster/blob/master/images/change_text.gif)
