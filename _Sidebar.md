@@ -10,13 +10,13 @@
 ## Modules
 
 * [lobs](lobs)
-* [lobs.source](source)
-* [lobs.scene](scene)
-* [lobs.event](event)
-* [lobs.hotkey](hotkey)
-* [lobs.timer](timer)
-* [lobs.settings](settings)
-* [lobs.util](util)
+* [lobs.source](lobs.source)
+* [lobs.scene](lobs.scene)
+* [lobs.event](lobs.event)
+* [lobs.hotkey](lobs.hotkey)
+* [lobs.timer](lobs.timer)
+* [lobs.settings](lobs.settings)
+* [lobs.util](lobs.util)
 
 ## Types
 
